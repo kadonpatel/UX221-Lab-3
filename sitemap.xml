@@ -1,0 +1,28 @@
+<?xml ?>
+<urlset>
+    <url>
+        <loc>
+            http://localhost:8000/check-the-my-angle-page/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/my-angle/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/category/uncategorized/
+        </loc>
+    </url>
+    <url>
+        <loc>
+            http://localhost:8000/author/kadonpatel/
+        </loc>
+    </url>
+</urlset>
